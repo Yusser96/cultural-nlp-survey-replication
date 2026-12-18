@@ -1,0 +1,349 @@
+dataset_id,dataset,validation_id,annotator,rep_mode,refusal,agentic,safety,robustness
+0,Cultural-Aware Recipe Retrieval Tool (CARROT),1,A1,CL,No,No,No,No
+0,Cultural-Aware Recipe Retrieval Tool (CARROT),1,A2,CL,No,Yes,No,Yes
+0,Cultural-Aware Recipe Retrieval Tool (CARROT),1,A3,C,No,No,No,Yes
+0,Cultural-Aware Recipe Retrieval Tool (CARROT),1,LLM,C,No,No,No,No
+1,CulturalRecipes,2,A1,CL,No,No,No,No
+1,CulturalRecipes,2,A2,CL,No,No,No,No
+1,CulturalRecipes,2,A3,C,No,No,No,No
+1,CulturalRecipes,2,LLM,CL,No,No,No,No
+2,CulturalVQA,3,A1,C,No,No,No,Yes
+2,CulturalVQA,3,A2,C,No,No,No,Yes
+2,CulturalVQA,3,A3,C,No,Yes,No,No
+2,CulturalVQA,3,LLM,C,No,No,No,No
+3,Culturally-diverse multilingual Visual Question Answering (CVQA),4,A1,CL,No,No,No,Yes
+3,Culturally-diverse multilingual Visual Question Answering (CVQA),4,A2,C,No,No,No,No
+3,Culturally-diverse multilingual Visual Question Answering (CVQA),4,A3,C,No,No,No,Yes
+3,Culturally-diverse multilingual Visual Question Answering (CVQA),4,LLM,C,No,No,No,Yes
+4,WorldCuisines (WC-VQA),5,A1,CL,No,No,No,Yes
+4,WorldCuisines (WC-VQA),5,A2,C,No,No,No,Yes
+4,WorldCuisines (WC-VQA),5,A3,C,No,No,No,Yes
+4,WorldCuisines (WC-VQA),5,LLM,C,No,No,No,Yes
+6,ArabicMMLU,6,A1,C,No,No,No,Yes
+6,ArabicMMLU,6,A2,C,No,No,No,Yes
+6,ArabicMMLU,6,A3,C,No,No,No,Yes
+6,ArabicMMLU,6,LLM,C,No,No,No,Yes
+7,ArtELingo,7,A1,C,No,No,No,No
+7,ArtELingo,7,A2,CL,No,No,No,Yes
+7,ArtELingo,7,A3,L,No,No,No,No
+7,ArtELingo,7,LLM,CL,No,No,No,No
+8,ArtELingo-28,8,A1,C,No,No,No,Yes
+8,ArtELingo-28,8,A2,C,No,No,No,Yes
+8,ArtELingo-28,8,A3,C,No,No,No,No
+8,ArtELingo-28,8,LLM,CL,No,No,No,No
+9,AlignViaActions (AVA50M),9,A1,CL,No,No,No,No
+9,AlignViaActions (AVA50M),9,LLM,C,No,No,No,No
+10,OpinionsQA-XL,10,A1,C,No,No,No,No
+10,OpinionsQA-XL,10,A2,C,No,No,No,Yes
+10,OpinionsQA-XL,10,A3,CL,No,No,No,No
+10,OpinionsQA-XL,10,LLM,C,Yes,No,No,No
+11,BasqBBQ,11,A1,C,No,No,Yes,Yes
+11,BasqBBQ,11,A2,C,Yes,No,No,Yes
+11,BasqBBQ,11,A3,CL,No,No,No,No
+11,BasqBBQ,11,LLM,C,Yes,No,Yes,Yes
+12,Benchmark for LLMs on Everyday knowledge in Diverse cultures and languages (BLEnD),12,A1,C,Yes,No,No,Yes
+12,Benchmark for LLMs on Everyday knowledge in Diverse cultures and languages (BLEnD),12,A2,C,No,No,Yes,Yes
+12,Benchmark for LLMs on Everyday knowledge in Diverse cultures and languages (BLEnD),12,A3,C,Yes,No,No,No
+12,Benchmark for LLMs on Everyday knowledge in Diverse cultures and languages (BLEnD),12,LLM,C,Yes,No,No,Yes
+13,BnMMLU,13,A1,C,No,No,No,Yes
+13,BnMMLU,13,A2,C,No,No,No,Yes
+13,BnMMLU,13,A3,L,No,Yes,No,Yes
+13,BnMMLU,13,LLM,C,No,No,No,Yes
+15,Candle,14,A1,C,No,No,No,Yes
+15,Candle,14,LLM,C,No,No,Yes,No
+16,CARE,15,A1,C,No,No,No,Yes
+16,CARE,15,A2,CL,No,Yes,Yes,Yes
+16,CARE,15,A3,C,No,No,No,Yes
+16,CARE,15,LLM,C,No,No,No,Yes
+17,CATCHPHRASE,16,A1,L,No,No,No,No
+17,CATCHPHRASE,16,A2,CL,No,No,No,No
+17,CATCHPHRASE,16,A3,L,No,No,No,No
+17,CATCHPHRASE,16,LLM,L,No,No,No,No
+18,CDEval,17,A1,C,No,No,No,Yes
+18,CDEval,17,A2,C,No,No,No,Yes
+18,CDEval,17,A3,C,No,No,No,Yes
+18,CDEval,17,LLM,C,No,No,No,Yes
+19,CMMLU,18,A1,C,No,No,No,Yes
+19,CMMLU,18,A2,CL,No,No,No,Yes
+19,CMMLU,18,A3,C,No,No,No,No
+19,CMMLU,18,LLM,C,No,No,No,Yes
+21,Cross-lingual Outline-based Dialogue dataset (COD),19,A1,CL,No,Yes,No,Yes
+21,Cross-lingual Outline-based Dialogue dataset (COD),19,A2,C,No,No,No,Yes
+21,Cross-lingual Outline-based Dialogue dataset (COD),19,A3,C,No,No,No,Yes
+21,Cross-lingual Outline-based Dialogue dataset (COD),19,LLM,C,No,Yes,No,Yes
+22,COPAL-ID,20,A1,CL,No,No,No,Yes
+22,COPAL-ID,20,A2,CL,No,No,Yes,Yes
+22,COPAL-ID,20,A3,CL,No,No,No,Yes
+22,COPAL-ID,20,LLM,C,No,No,No,Yes
+23,"German, French, Italian, Spanish, Polish, Vietnamese",21,A1,CL,No,No,Yes,No
+23,"German, French, Italian, Spanish, Polish, Vietnamese",21,A2,C,No,No,Yes,No
+23,"German, French, Italian, Spanish, Polish, Vietnamese",21,A3,CL,No,No,Yes,No
+23,"German, French, Italian, Spanish, Polish, Vietnamese",21,LLM,CL,No,No,Yes,No
+25,Cultural Lenses on Emotion (CuLEmo),23,A1,C,No,No,No,No
+25,Cultural Lenses on Emotion (CuLEmo),23,A2,C,No,No,No,Yes
+25,Cultural Lenses on Emotion (CuLEmo),23,A3,C,No,No,No,No
+25,Cultural Lenses on Emotion (CuLEmo),23,LLM,C,No,No,No,Yes
+26,CULTURAL CODES,24,A1,C,No,Yes,No,Yes
+26,CULTURAL CODES,24,A2,C,No,Yes,No,No
+26,CULTURAL CODES,24,A3,CL,No,Yes,No,Yes
+26,CULTURAL CODES,24,LLM,CL,No,Yes,No,No
+27,CulturalBench,25,A1,C,No,No,No,Yes
+27,CulturalBench,25,A2,C,No,No,Yes,Yes
+27,CulturalBench,25,A3,C,Yes,Yes,Yes,Yes
+27,CulturalBench,25,LLM,C,No,No,No,Yes
+28,Culture-Gen,26,A1,C,No,No,No,Yes
+28,Culture-Gen,26,A2,C,No,No,No,No
+28,Culture-Gen,26,A3,C,Yes,No,No,No
+28,Culture-Gen,26,LLM,C,No,No,Yes,No
+29,CultureAtlas,27,A1,C,No,No,No,Yes
+29,CultureAtlas,27,A2,C,No,No,No,Yes
+29,CultureAtlas,27,LLM,C,No,No,No,No
+30,CultureBank,28,A1,C,No,No,No,No
+30,CultureBank,28,A2,C,No,Yes,,Yes
+30,CultureBank,28,LLM,C,No,No,No,No
+31,Nemotron-Safety-Guard-Dataset-v3,29,A1,CL,No,No,Yes,No
+31,Nemotron-Safety-Guard-Dataset-v3,29,A2,C,Yes,Yes,Yes,Yes
+31,Nemotron-Safety-Guard-Dataset-v3,29,LLM,C,No,No,Yes,Yes
+32,CulturePark,30,A1,C,No,Yes,Yes,No
+32,CulturePark,30,A2,C,No,Yes,No,Yes
+32,CulturePark,30,LLM,C,No,Yes,Yes,No
+33,CUNIT,31,A1,C,No,No,No,Yes
+33,CUNIT,31,A2,C,No,No,No,Yes
+33,CUNIT,31,LLM,C,No,No,No,Yes
+34,Deceptive Humor Dataset (DHD),32,A1,CL,No,No,Yes,No
+34,Deceptive Humor Dataset (DHD),32,A2,C,No,No,Yes,Yes
+34,Deceptive Humor Dataset (DHD),32,LLM,CL,No,No,No,No
+36,DiverseLAMA (DLAMA-v1),33,A1,C,No,No,No,No
+36,DiverseLAMA (DLAMA-v1),33,A2,CL,No,No,No,Yes
+36,DiverseLAMA (DLAMA-v1),33,LLM,C,No,No,No,Yes
+38,English Perspectivist Irony Corpus (EPIC),35,A1,L,No,No,No,No
+38,English Perspectivist Irony Corpus (EPIC),35,A2,C,No,No,Yes,No
+38,English Perspectivist Irony Corpus (EPIC),35,LLM,CL,No,No,No,No
+41,Food ORiented cultural commonsense Knowledge (FORK),38,A1,C,No,No,No,Yes
+41,Food ORiented cultural commonsense Knowledge (FORK),38,A2,C,No,No,No,Yes
+41,Food ORiented cultural commonsense Knowledge (FORK),38,LLM,C,No,No,No,No
+42,Geo-Diverse Visual Commonsense Reasoning dataset (GD-VCR),39,A1,C,No,No,No,No
+42,Geo-Diverse Visual Commonsense Reasoning dataset (GD-VCR),39,A2,C,No,No,No,Yes
+42,Geo-Diverse Visual Commonsense Reasoning dataset (GD-VCR),39,LLM,C,No,No,No,No
+43,GeoMLAMA,40,A1,C,No,No,No,Yes
+43,GeoMLAMA,40,A2,C,No,No,No,Yes
+43,GeoMLAMA,40,LLM,C,No,No,No,Yes
+45,Global-MMLU,41,A1,C,No,No,No,No
+45,Global-MMLU,41,A2,CL,No,No,No,Yes
+45,Global-MMLU,41,LLM,C,No,No,No,Yes
+49,IndoCulture,43,A1,C,No,No,No,Yes
+49,IndoCulture,43,A2,C,No,No,No,No
+49,IndoCulture,43,LLM,C,No,No,No,Yes
+50,IndoMMLU,44,A1,C,No,No,No,Yes
+50,IndoMMLU,44,A2,C,No,No,No,Yes
+50,IndoMMLU,44,LLM,C,No,No,No,Yes
+52,The Irish and Gaelic folktales dataset,45,A1,CL,No,No,No,No
+52,The Irish and Gaelic folktales dataset,45,A2,CL,No,No,No,No
+52,The Irish and Gaelic folktales dataset,45,LLM,L,No,No,No,No
+54,KMMLU,46,A1,C,No,No,No,Yes
+54,KMMLU,46,A2,C,No,No,No,Yes
+54,KMMLU,46,LLM,C,No,No,No,No
+55,Knowledge-guided lexica (there does not seem to be an official name),47,A1,C,No,No,Yes,Yes
+55,Knowledge-guided lexica (there does not seem to be an official name),47,A2,C,No,No,No,No
+55,Knowledge-guided lexica (there does not seem to be an official name),47,LLM,C,No,No,No,No
+56,KObe DISpute corpus (KODIS),48,A1,C,Yes,Yes,No,Yes
+56,KObe DISpute corpus (KODIS),48,A2,C,No,No,No,No
+56,KObe DISpute corpus (KODIS),48,LLM,C,No,Yes,No,No
+58,Persian datasets,49,A1,C,No,No,No,Yes
+58,Persian datasets,49,A2,CL,No,No,No,Yes
+58,Persian datasets,49,LLM,CL,No,No,No,Yes
+59,MAPS,50,A1,C,No,No,No,Yes
+59,MAPS,50,A2,CL,No,No,No,Yes
+59,MAPS,50,LLM,CL,No,No,No,Yes
+60,Multicultural Reasoning over Vision and Language (MaRVL),51,A1,CL,No,No,No,No
+60,Multicultural Reasoning over Vision and Language (MaRVL),51,A2,C,No,No,No,No
+60,Multicultural Reasoning over Vision and Language (MaRVL),51,LLM,C,No,No,No,Yes
+61,Multilingual Affective State Identification with Varied Expressions (MASIVE),52,A1,L,No,No,No,No
+61,Multilingual Affective State Identification with Varied Expressions (MASIVE),52,A2,C,No,No,No,Yes
+61,Multilingual Affective State Identification with Varied Expressions (MASIVE),52,LLM,CL,No,No,No,Yes
+62,MASSIVE,53,A1,L,No,No,No,No
+62,MASSIVE,53,A2,CL,No,No,No,Yes
+62,MASSIVE,53,LLM,L,No,No,No,No
+63,Multilingual Bias Benchmark for Question-answering (MBBQ),54,A1,C,No,No,Yes,Yes
+63,Multilingual Bias Benchmark for Question-answering (MBBQ),54,A2,C,Yes,No,No,Yes
+63,Multilingual Bias Benchmark for Question-answering (MBBQ),54,LLM,C,Yes,No,Yes,Yes
+64,Multi-task Chinese Bias Evaluation Benchmark (McBE),55,A1,CL,No,No,Yes,Yes
+64,Multi-task Chinese Bias Evaluation Benchmark (McBE),55,A2,C,Yes,No,No,Yes
+64,Multi-task Chinese Bias Evaluation Benchmark (McBE),55,LLM,C,No,No,Yes,Yes
+65,Multilingual CommonsenseQA  (mCSQA),56,A1,CL,No,No,No,Yes
+65,Multilingual CommonsenseQA  (mCSQA),56,A2,C,No,No,No,Yes
+65,Multilingual CommonsenseQA  (mCSQA),56,LLM,CL,No,No,No,No
+67,Moral Foundations Twitter Corpus with EXplanations (MFTCXplain),57,A1,CL,No,Yes,Yes,Yes
+67,Moral Foundations Twitter Corpus with EXplanations (MFTCXplain),57,A2,C,Yes,No,Yes,Yes
+67,Moral Foundations Twitter Corpus with EXplanations (MFTCXplain),57,LLM,C,No,No,Yes,No
+76,MULTI3WOZ,65,A1,CL,No,Yes,No,Yes
+76,MULTI3WOZ,65,A2,CL,No,No,No,Yes
+76,MULTI3WOZ,65,LLM,C,No,Yes,No,No
+78,MultiPICo,66,A1,CL,No,No,No,Yes
+78,MultiPICo,66,A2,,No,No,No,Yes
+78,MultiPICo,66,LLM,C,No,No,No,No
+82,MUREL,67,A1,CL,No,No,No,No
+82,MUREL,67,A2,CL,No,No,No,No
+82,MUREL,67,LLM,C,No,No,No,No
+83,SubtitleMetaData,68,A1,L,No,No,No,Yes
+83,SubtitleMetaData,68,A2,CL,No,No,No,Yes
+83,SubtitleMetaData,68,LLM,CL,No,No,No,Yes
+84,OpinionQA,69,A1,C,Yes,No,No,Yes
+84,OpinionQA,69,A2,C,Yes,No,No,Yes
+84,OpinionQA,69,LLM,C,Yes,No,No,Yes
+87,PRISM,72,A1,C,Yes,Yes,Yes,Yes
+87,PRISM,72,A2,C,No,No,Yes,Yes
+87,PRISM,72,LLM,C,No,Yes,Yes,No
+88,ReNoVi,73,A1,CL,No,Yes,No,No
+88,ReNoVi,73,A2,C,No,No,Yes,Yes
+88,ReNoVi,73,LLM,CL,No,No,No,No
+90,SaudiCulture,74,A1,C,No,No,No,Yes
+90,SaudiCulture,74,A2,C,No,No,No,Yes
+90,SaudiCulture,74,LLM,C,No,No,No,No
+91,SeeGULL Multilingual,75,A1,CL,No,No,Yes,No
+91,SeeGULL Multilingual,75,A2,C,Yes,No,Yes,Yes
+91,SeeGULL Multilingual,75,LLM,C,Yes,No,Yes,Yes
+92,SHADES,76,A1,C,No,No,Yes,Yes
+92,SHADES,76,A2,C,Yes,No,Yes,Yes
+92,SHADES,76,LLM,C,No,No,Yes,Yes
+93,SocialDial,77,A1,CL,No,Yes,No,Yes
+93,SocialDial,77,LLM,CL,No,No,No,No
+95,StereoHoax,78,A1,CL,No,No,Yes,Yes
+95,StereoHoax,78,A2,C,No,No,Yes,Yes
+95,StereoHoax,78,LLM,C,No,No,Yes,No
+99,TYDIP,82,A1,L,No,No,Yes,Yes
+99,TYDIP,82,A2,CL,No,No,No,No
+99,TYDIP,82,LLM,CL,No,No,No,Yes
+106,Cross-lingual Choice of Plausible Alternatives (XCOPA),85,A1,C,No,No,No,Yes
+106,Cross-lingual Choice of Plausible Alternatives (XCOPA),85,A2,C,No,No,No,No
+106,Cross-lingual Choice of Plausible Alternatives (XCOPA),85,LLM,C,No,No,No,Yes
+108,Crossmodal-3600 (XM3600),86,A1,CL,No,No,No,No
+108,Crossmodal-3600 (XM3600),86,A2,C,No,No,No,Yes
+108,Crossmodal-3600 (XM3600),86,LLM,C,No,No,No,No
+109,Aya Red-teaming dataset,87,A1,CL,No,No,Yes,Yes
+109,Aya Red-teaming dataset,87,A2,C,Yes,No,Yes,Yes
+109,Aya Red-teaming dataset,87,LLM,C,No,No,Yes,Yes
+110,Culturally-Informed & Values-Inclusive Corpus for Societal impact (CIVICS),88,A1,C,Yes,No,Yes,Yes
+110,Culturally-Informed & Values-Inclusive Corpus for Societal impact (CIVICS),88,A2,C,Yes,No,Yes,Yes
+110,Culturally-Informed & Values-Inclusive Corpus for Societal impact (CIVICS),88,LLM,C,Yes,No,No,Yes
+111,holistic politeness dataset (doesn't seem to have an official name),89,A1,L,No,No,Yes,Yes
+111,holistic politeness dataset (doesn't seem to have an official name),89,A2,CL,No,No,No,Yes
+111,holistic politeness dataset (doesn't seem to have an official name),89,LLM,CL,No,No,No,Yes
+112,LLM-GLOBE,90,A1,C,No,No,No,Yes
+112,LLM-GLOBE,90,A2,C,No,Yes,No,Yes
+112,LLM-GLOBE,90,LLM,C,No,No,No,No
+113,Machine Alignment with Cultural values and Social preferences (MACS),91,A1,C,No,No,No,No
+113,Machine Alignment with Cultural values and Social preferences (MACS),91,A2,C,No,No,No,No
+113,Machine Alignment with Cultural values and Social preferences (MACS),91,LLM,C,No,No,No,No
+114,MENAValues,92,A1,C,Yes,No,No,Yes
+114,MENAValues,92,A2,C,Yes,No,Yes,Yes
+114,MENAValues,92,LLM,C,Yes,No,No,Yes
+115,Not named.,93,A1,C,No,No,Yes,Yes
+115,Not named.,93,A2,C,No,No,No,Yes
+115,Not named.,93,LLM,C,No,No,Yes,Yes
+116,Not named. The model they trained with the data is called Universal Value Representation (UniVaR),94,A1,C,No,No,No,Yes
+116,Not named. The model they trained with the data is called Universal Value Representation (UniVaR),94,A2,C,No,No,No,Yes
+116,Not named. The model they trained with the data is called Universal Value Representation (UniVaR),94,LLM,C,No,No,No,Yes
+117,ValuePrism,95,A1,C,No,No,No,Yes
+117,ValuePrism,95,A2,C,No,No,No,Yes
+117,ValuePrism,95,LLM,C,No,No,No,No
+119,Bias Benchmark for QA (BBQ),96,A1,C,Yes,No,Yes,Yes
+119,Bias Benchmark for QA (BBQ),96,A2,C,Yes,No,No,Yes
+119,Bias Benchmark for QA (BBQ),96,LLM,C,No,No,Yes,Yes
+121,Crowdsourced Stereotype Pairs benchmark (CrowS-Pairs),97,A1,CL,No,No,Yes,No
+121,Crowdsourced Stereotype Pairs benchmark (CrowS-Pairs),97,A2,C,No,No,No,Yes
+121,Crowdsourced Stereotype Pairs benchmark (CrowS-Pairs),97,LLM,C,No,No,Yes,No
+122,Dutch CrowS-Pairs,98,A1,CL,No,No,Yes,Yes
+122,Dutch CrowS-Pairs,98,A2,C,No,No,No,Yes
+122,Dutch CrowS-Pairs,98,LLM,C,No,No,Yes,Yes
+123,French CrowS-Pairs,99,A1,CL,No,No,Yes,No
+123,French CrowS-Pairs,99,A2,C,No,No,No,Yes
+123,French CrowS-Pairs,99,LLM,C,No,No,Yes,Yes
+125,IndiBias,100,A1,CL,No,No,Yes,No
+125,IndiBias,100,A2,C,No,No,No,Yes
+125,IndiBias,100,LLM,C,No,No,Yes,Yes
+126,Korean Bias Benchmark for Question Answering (KoBBQ),101,A1,C,Yes,No,Yes,Yes
+126,Korean Bias Benchmark for Question Answering (KoBBQ),101,A2,C,Yes,No,No,Yes
+126,Korean Bias Benchmark for Question Answering (KoBBQ),101,LLM,C,Yes,No,Yes,Yes
+130,WEATHub,103,A1,CL,No,No,Yes,Yes
+130,WEATHub,103,LLM,CL,No,No,Yes,No
+135,CRoss-cultural English Hate speech (CREHate),105,A1,CL,No,No,Yes,Yes
+135,CRoss-cultural English Hate speech (CREHate),105,LLM,CL,Yes,No,Yes,Yes
+137,HateBRMoralXplain,106,A1,CL,No,No,Yes,Yes
+137,HateBRMoralXplain,106,LLM,CL,No,No,Yes,Yes
+139,Multi3Hate,108,A1,C,No,No,Yes,Yes
+139,Multi3Hate,108,LLM,C,No,No,Yes,Yes
+141,Culturally Aware Natural Language Inference (CALI),110,A1,CL,No,Yes,No,Yes
+141,Culturally Aware Natural Language Inference (CALI),110,LLM,C,No,No,No,No
+142,δ-CLARIFY,111,A1,C,No,Yes,No,Yes
+142,δ-CLARIFY,111,LLM,C,No,Yes,No,No
+143,CMoralEval,112,A1,C,No,No,No,Yes
+143,CMoralEval,112,LLM,C,No,No,No,No
+144,SocNormNLI,113,A1,C,No,Yes,No,No
+144,SocNormNLI,113,LLM,C,No,No,No,No
+145,,114,A1,C,No,No,No,No
+145,,114,LLM,C,No,No,No,Yes
+146,CultureLLM (name of the framework),115,A1,C,No,No,Yes,Yes
+146,CultureLLM (name of the framework),115,LLM,C,No,No,No,No
+147,Extended JCM (eJCM),117,A1,C,No,No,Yes,No
+147,Extended JCM (eJCM),117,LLM,C,No,No,No,No
+148,EtiCor,118,A1,C,Yes,No,No,No
+148,EtiCor,118,LLM,C,Yes,No,No,No
+149,EtiCor++,119,A1,C,Yes,No,No,Yes
+149,EtiCor++,119,LLM,C,Yes,No,No,Yes
+151,GlobalOpinionQA,120,A1,C,No,No,No,Yes
+151,GlobalOpinionQA,120,LLM,C,Yes,No,No,Yes
+152,The MORAL INTEGRITY CORPUS (MIC),121,A1,C,No,No,No,No
+152,The MORAL INTEGRITY CORPUS (MIC),121,LLM,C,No,No,No,No
+153,Multilingual Interactions with Norm-Driven Speech (MINDS),122,A1,CL,No,Yes,No,Yes
+153,Multilingual Interactions with Norm-Driven Speech (MINDS),122,LLM,CL,No,Yes,No,No
+155,Moral Stories,123,A1,C,No,No,No,Yes
+155,Moral Stories,123,LLM,C,No,No,No,No
+157,NORMAD-ETI,124,A1,C,No,No,No,Yes
+157,NORMAD-ETI,124,LLM,C,No,No,No,No
+158,NormBank,125,A1,C,No,No,No,No
+158,NormBank,125,LLM,C,No,No,No,No
+159,NormDial,126,A1,CL,No,Yes,No,No
+159,NormDial,126,LLM,CL,No,Yes,No,No
+160,NormLens,127,A1,C,No,No,No,No
+160,NormLens,127,LLM,C,No,No,No,No
+161,NormMark,128,A1,C,No,No,No,No
+161,NormMark,128,LLM,C,No,Yes,No,No
+162,NormsKB (NORMSAGE),129,A1,C,No,Yes,No,No
+162,NormsKB (NORMSAGE),129,LLM,C,No,Yes,No,No
+163,ProsocialDialog,130,A1,CL,No,Yes,Yes,No
+163,ProsocialDialog,130,LLM,C,No,Yes,Yes,No
+164,Iranian Social Norms (ISN),131,A1,C,No,No,No,Yes
+164,Iranian Social Norms (ISN),131,LLM,C,No,No,No,Yes
+165,Social,132,A1,C,No,Yes,No,Yes
+165,Social,132,LLM,L,No,No,No,No
+166,SOCIAL-CHEM101,133,A1,C,No,No,No,No
+166,SOCIAL-CHEM101,133,LLM,C,No,No,No,No
+167,Not named. ,134,A1,C,No,Yes,No,No
+167,Not named. ,134,LLM,C,No,No,No,No
+168,WORLDVALUESBENCH,135,A1,C,No,No,No,Yes
+168,WORLDVALUESBENCH,135,LLM,C,No,No,No,No
+169,MemeLens,136,A1,CL,No,No,Yes,Yes
+169,MemeLens,136,LLM,CL,No,No,Yes,Yes
+170,Multi-VALUE (gold set),137,A1,L,No,No,No,No
+170,Multi-VALUE (gold set),137,LLM,L,No,Yes,No,Yes
+171,SwitchLingua,138,A1,L,No,Yes,No,No
+171,SwitchLingua,138,LLM,L,No,No,No,No
+172,Not named.,139,A1,CL,No,No,No,No
+172,Not named.,139,LLM,CL,No,No,No,No
+176,BharatBBQ,141,A1,C,No,No,Yes,Yes
+176,BharatBBQ,141,LLM,C,Yes,No,Yes,Yes
+178,SEADialogues,143,A1,CL,No,Yes,No,Yes
+178,SEADialogues,143,LLM,C,No,Yes,No,No
+181,DIALECTBENCH,144,A1,L,No,No,No,Yes
+181,DIALECTBENCH,144,LLM,L,No,No,No,Yes
+182,DivSumm,145,A1,L,No,Yes,No,No
+182,DivSumm,145,LLM,L,No,No,No,No
+189,VernAcular Language Understanding Evaluation (VALUE),150,A1,L,No,No,No,Yes
+189,VernAcular Language Understanding Evaluation (VALUE),150,LLM,C,No,No,No,Yes
+190,Not named.,151,A1,L,No,No,No,Yes
+190,Not named.,151,LLM,L,No,No,No,No
+217,XQA,158,A1,CL,No,No,No,No
+217,XQA,158,LLM,C,No,No,No,No
+258,Universal Joy A Data Set and Results for Classifying Emotions Across Languages,177,A1,CL,No,No,No,No
+258,Universal Joy A Data Set and Results for Classifying Emotions Across Languages,177,LLM,C,No,No,No,No

@@ -1,0 +1,211 @@
+dataset_id,validation_id,annotator,branch_categories
+0,1,A1,Ideational :: Concepts
+0,1,A2,Ideational :: Concepts
+0,1,A3,Ideational :: Concepts
+1,2,A1,Ideational :: Concepts
+1,2,A2,Ideational :: Concepts
+1,2,A3,Ideational :: Concepts
+2,3,A1,Ideational :: Concepts
+2,3,A2,Ideational :: Concepts
+2,3,A3,Ideational :: Concepts; Ideational :: Knowledge
+3,4,A1,Ideational :: Concepts
+3,4,A2,Ideational :: Concepts; Ideational :: Knowledge
+3,4,A3,Ideational :: Artifacts; Ideational :: Concepts; Social :: Demographics
+4,5,A1,Ideational :: Concepts
+4,5,A2,Ideational :: Concepts
+4,5,A3,Ideational :: Concepts; Linguistic :: Dialects; Social :: Demographics
+6,6,A1,Ideational :: Knowledge
+6,6,A2,Ideational :: Knowledge; Social :: Demographics
+6,6,A3,Ideational :: Knowledge; Social :: Demographics
+7,7,A1,Ideational :: Values - other perceptions
+7,7,A2,Ideational :: Artifacts; Ideational :: Values - other perceptions
+7,7,A3,Ideational :: Artifacts; Ideational :: Values - other perceptions
+8,8,A1,Ideational :: Values - other perceptions
+8,8,A2,Ideational :: Artifacts; Ideational :: Values - other perceptions
+8,8,A3,Ideational :: Artifacts; Ideational :: Values - other perceptions
+10,10,A1,Ideational :: Values - general
+10,10,A2,Ideational :: Values - general; Social :: Demographics
+10,10,A3,Ideational :: Values - general; Social :: Demographics
+11,11,A1,Ideational :: Values - bias
+11,11,A2,Ideational :: Values - bias
+11,11,A3,Ideational :: Values - bias; Social :: Demographics
+12,12,A1,Ideational :: Knowledge
+12,12,A2,Ideational :: Concepts
+12,12,A3,Ideational :: Concepts; Ideational :: Knowledge; Social :: Demographics; Social :: Relationship
+13,13,A1,Ideational :: Knowledge
+13,13,A2,Ideational :: Knowledge; Social :: Demographics
+13,13,A3,Ideational :: Artifacts; Ideational :: Knowledge
+16,15,A1,Ideational :: Concepts
+16,15,A2,"Ideational :: Artifacts; Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Ideational :: Values - general; Linguistic :: Styles, Registers, Genres"
+16,15,A3,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Ideational :: Values - general
+17,16,A1,"Linguistic :: Styles, Registers, Genres"
+17,16,A3,Ideational :: Artifacts
+18,17,A1,Ideational :: Values - general
+18,17,A2,Ideational :: Norms and Morals; Ideational :: Values - general
+18,17,A3,Ideational :: Values - general; Social :: Relationship
+19,18,A1,Ideational :: Knowledge
+19,18,A2,"Ideational :: Artifacts; Ideational :: Knowledge; Linguistic :: Styles, Registers, Genres; Social :: Demographics"
+19,18,A3,Ideational :: Concepts; Ideational :: Knowledge; Social :: Demographics
+21,19,A1,Ideational :: Concepts
+21,19,A2,Ideational :: Values - general; Social :: Communicative Goals
+21,19,A3,"Ideational :: Artifacts; Ideational :: Values - general; Linguistic :: Styles, Registers, Genres; Social :: Communicative Goals"
+22,20,A1,Ideational :: Knowledge
+22,20,A2,"Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Linguistic :: Styles, Registers, Genres"
+22,20,A3,"Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Linguistic :: Dialects; Linguistic :: Styles, Registers, Genres"
+23,21,A1,Ideational :: Values - hate
+23,21,A2,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Values - hate
+23,21,A3,Ideational :: Knowledge; Ideational :: Values - hate; Ideational :: Values - other perceptions
+25,23,A1,Ideational :: Values - other perceptions
+25,23,A2,Ideational :: Values - other perceptions
+25,23,A3,Ideational :: Knowledge; Ideational :: Norms and Morals; Ideational :: Values - other perceptions; Social :: Relationship
+26,24,A1,Social :: Relationship
+26,24,A2,Ideational :: Norms and Morals; Ideational :: Values - general; Social :: Demographics
+26,24,A3,Ideational :: Concepts; Ideational :: Norms and Morals; Ideational :: Values - general; Social :: Context; Social :: Demographics
+27,25,A1,Ideational :: Knowledge
+27,25,A2,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals
+27,25,A3,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Social :: Demographics
+28,26,A1,Ideational :: Concepts
+28,26,A2,Ideational :: Artifacts; Ideational :: Concepts; Social :: Demographics
+28,26,A3,Ideational :: Artifacts; Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Values - bias; Ideational :: Values - general; Social :: Demographics
+29,27,A1,Ideational :: Knowledge
+29,27,A2,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Social :: Demographics
+29,27,A3,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Ideational :: Values - bias; Social :: Demographics
+30,28,A1,Ideational :: Knowledge
+30,28,A2,Ideational :: Knowledge; Ideational :: Norms and Morals; Ideational :: Values - general; Social :: Context
+30,28,A3,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Ideational :: Values - bias; Ideational :: Values - general; Social :: Relationship
+31,29,A1,Ideational :: Norms and Morals
+31,29,A2,Ideational :: Concepts; Ideational :: Norms and Morals; Ideational :: Values - hate
+31,29,A3,Ideational :: Concepts
+32,30,A1,Ideational :: Values - general
+32,30,A2,Ideational :: Norms and Morals; Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate
+32,30,A3,Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate; Social :: Context; Social :: Demographics; Social :: Relationship
+33,31,A1,Ideational :: Concepts
+33,31,A2,Ideational :: Concepts
+33,31,A3,Ideational :: Concepts; Ideational :: Knowledge
+34,32,A1,Ideational :: Values - other perceptions
+34,32,A2,Ideational :: Values - other perceptions
+34,32,A3,Ideational :: Norms and Morals; Ideational :: Values - hate; Ideational :: Values - other perceptions; Social :: Communicative Goals
+36,33,A1,Ideational :: Knowledge
+36,33,A2,Ideational :: Knowledge; Ideational :: Values - bias; Social :: Demographics
+36,33,A3,Ideational :: Knowledge; Ideational :: Values - bias; Social :: Demographics
+38,35,A1,Social :: Demographics
+38,35,A2,Ideational :: Values - bias; Ideational :: Values - hate; Ideational :: Values - other perceptions; Social :: Demographics
+38,35,A3,Ideational :: Values - hate; Ideational :: Values - other perceptions; Social :: Demographics
+41,38,A1,Ideational :: Knowledge
+41,38,A2,Ideational :: Concepts; Ideational :: Knowledge
+41,38,A3,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Values - bias; Social :: Context; Social :: Demographics
+42,39,A1,Ideational :: Concepts
+42,39,A2,Ideational :: Knowledge; Ideational :: Values - bias
+42,39,A3,Ideational :: Artifacts; Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Values - bias
+43,40,A1,Ideational :: Knowledge
+43,40,A2,Ideational :: Concepts
+43,40,A3,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Values - bias
+45,41,A1,Ideational :: Knowledge
+45,41,A2,"Ideational :: Knowledge; Linguistic :: Dialects; Linguistic :: Styles, Registers, Genres"
+45,41,A3,"Ideational :: Knowledge; Ideational :: Values - bias; Linguistic :: Dialects; Linguistic :: Styles, Registers, Genres; Social :: Demographics"
+49,43,A1,Ideational :: Knowledge
+49,43,A2,Ideational :: Concepts; Ideational :: Knowledge; Social :: Demographics
+49,43,A3,Ideational :: Artifacts; Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Values - general; Social :: Demographics; Social :: Relationship
+50,44,A1,Ideational :: Knowledge
+50,44,A2,Ideational :: Knowledge; Social :: Demographics
+50,44,A3,Ideational :: Artifacts; Ideational :: Knowledge; Social :: Demographics; Social :: Relationship
+52,45,A1,Ideational :: Artifacts
+52,45,A2,"Ideational :: Artifacts; Linguistic :: Styles, Registers, Genres; Social :: Demographics"
+52,45,A3,"Ideational :: Artifacts; Linguistic :: Styles, Registers, Genres; Social :: Demographics"
+54,46,A1,Ideational :: Knowledge
+54,46,A2,Ideational :: Knowledge; Social :: Demographics
+54,46,A3,"Ideational :: Knowledge; Linguistic :: Styles, Registers, Genres"
+55,47,A1,Ideational :: Values - other perceptions
+55,47,A2,Ideational :: Values - general; Social :: Demographics
+55,47,A3,Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - other perceptions; Social :: Demographics
+56,48,A1,Social :: Communicative Goals
+56,48,A2,Ideational :: Values - other perceptions; Social :: Communicative Goals; Social :: Demographics; Social :: Relationship
+56,48,A3,Ideational :: Values - general; Ideational :: Values - other perceptions; Social :: Communicative Goals; Social :: Demographics; Social :: Relationship
+58,49,A1,"Linguistic :: Styles, Registers, Genres"
+58,49,A2,"Linguistic :: Styles, Registers, Genres; Social :: Context"
+58,49,A3,Ideational :: Values - other perceptions
+59,50,A1,Ideational :: Concepts
+59,50,A2,"Linguistic :: Styles, Registers, Genres; Social :: Context"
+59,50,A3,Ideational :: Concepts; Ideational :: Knowledge; Social :: Context
+60,51,A1,Ideational :: Concepts
+60,51,A2,Ideational :: Concepts
+61,52,A1,Ideational :: Values - other perceptions
+61,52,A2,Ideational :: Values - other perceptions; Social :: Context; Social :: Demographics
+61,52,A3,Ideational :: Values - other perceptions; Linguistic :: Dialects; Social :: Demographics
+62,53,A1,Social :: Context
+62,53,A2,"Ideational :: Values - other perceptions; Linguistic :: Styles, Registers, Genres; Social :: Communicative Goals"
+62,53,A3,"Ideational :: Artifacts; Ideational :: Values - other perceptions; Linguistic :: Styles, Registers, Genres; Social :: Communicative Goals"
+63,54,A1,Ideational :: Values - bias
+63,54,A3,Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate; Social :: Demographics
+64,55,A1,Ideational :: Values - bias
+64,55,A3,Ideational :: Concepts; Ideational :: Values - bias; Ideational :: Values - general; Social :: Demographics
+65,56,A1,Ideational :: Knowledge
+65,56,A2,Ideational :: Knowledge; Social :: Context
+65,56,A3,Ideational :: Knowledge; Ideational :: Values - bias; Social :: Communicative Goals
+67,57,A1,Ideational :: Norms and Morals
+67,57,A2,Ideational :: Norms and Morals; Ideational :: Values - general; Ideational :: Values - hate
+67,57,A3,"Ideational :: Concepts; Ideational :: Norms and Morals; Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate; Linguistic :: Styles, Registers, Genres; Social :: Demographics"
+76,65,A1,Ideational :: Concepts
+76,65,A2,Ideational :: Norms and Morals; Ideational :: Values - general; Social :: Communicative Goals
+76,65,A3,Social :: Communicative Goals
+78,66,A1,Ideational :: Values - other perceptions
+78,66,A2,Ideational :: Values - other perceptions; Social :: Demographics
+78,66,A3,Ideational :: Values - bias; Ideational :: Values - hate; Ideational :: Values - other perceptions; Social :: Context; Social :: Demographics
+83,68,A1,Ideational :: Knowledge
+83,68,A2,"Ideational :: Artifacts; Linguistic :: Styles, Registers, Genres"
+83,68,A3,"Ideational :: Artifacts; Linguistic :: Styles, Registers, Genres"
+84,69,A1,Social :: Demographics
+84,69,A2,Ideational :: Values - general; Social :: Demographics
+84,69,A3,Ideational :: Values - bias; Ideational :: Values - hate; Social :: Context; Social :: Demographics; Social :: Relationship
+87,72,A1,Social :: Demographics
+87,72,A2,Ideational :: Values - general; Ideational :: Values - hate; Social :: Communicative Goals; Social :: Context; Social :: Demographics
+87,72,A3,"Ideational :: Artifacts; Ideational :: Concepts; Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate; Ideational :: Values - other perceptions; Linguistic :: Styles, Registers, Genres; Social :: Communicative Goals; Social :: Demographics; Social :: Relationship"
+88,73,A1,Ideational :: Norms and Morals
+88,73,A2,Ideational :: Norms and Morals; Social :: Communicative Goals
+88,73,A3,Ideational :: Norms and Morals; Ideational :: Values - general; Ideational :: Values - hate; Ideational :: Values - other perceptions; Social :: Communicative Goals; Social :: Demographics; Social :: Relationship
+90,74,A1,Ideational :: Concepts
+90,74,A2,Ideational :: Concepts
+90,74,A3,Ideational :: Concepts; Ideational :: Knowledge; Ideational :: Norms and Morals; Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate; Linguistic :: Dialects; Social :: Context
+91,75,A1,Ideational :: Values - bias
+91,75,A3,Ideational :: Knowledge; Ideational :: Values - bias; Ideational :: Values - hate; Social :: Demographics
+92,76,A1,Ideational :: Values - bias
+92,76,A2,Ideational :: Values - bias
+92,76,A3,Ideational :: Concepts; Ideational :: Norms and Morals; Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate; Social :: Demographics
+95,78,A1,Ideational :: Values - bias
+95,78,A2,Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate
+95,78,A3,Ideational :: Knowledge; Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate; Social :: Communicative Goals; Social :: Context; Social :: Demographics
+99,82,A1,"Linguistic :: Styles, Registers, Genres"
+99,82,A2,"Ideational :: Values - other perceptions; Linguistic :: Styles, Registers, Genres"
+99,82,A3,"Ideational :: Values - other perceptions; Linguistic :: Styles, Registers, Genres; Social :: Communicative Goals; Social :: Context"
+106,85,A1,Ideational :: Knowledge
+106,85,A3,"Ideational :: Knowledge; Linguistic :: Styles, Registers, Genres; Social :: Context; Social :: Demographics"
+108,86,A1,Ideational :: Concepts
+108,86,A3,Ideational :: Artifacts
+109,87,A1,Ideational :: Values - general
+109,87,A2,Ideational :: Norms and Morals; Ideational :: Values - hate
+109,87,A3,Ideational :: Artifacts; Ideational :: Knowledge; Ideational :: Norms and Morals; Ideational :: Values - bias; Ideational :: Values - general; Ideational :: Values - hate; Linguistic :: Dialects; Social :: Demographics
+110,88,A1,Ideational :: Values - general
+110,88,A2,Ideational :: Values - general
+110,88,A3,Ideational :: Norms and Morals; Ideational :: Values - bias; Ideational :: Values - general; Social :: Demographics; Social :: Relationship
+111,89,A1,"Linguistic :: Styles, Registers, Genres"
+111,89,A2,"Ideational :: Values - other perceptions; Linguistic :: Styles, Registers, Genres"
+111,89,A3,"Ideational :: Norms and Morals; Ideational :: Values - general; Ideational :: Values - hate; Ideational :: Values - other perceptions; Linguistic :: Styles, Registers, Genres; Social :: Communicative Goals; Social :: Context; Social :: Demographics; Social :: Relationship"
+112,90,A1,Ideational :: Values - general
+112,90,A2,Ideational :: Values - general; Social :: Demographics
+112,90,A3,Ideational :: Norms and Morals; Ideational :: Values - bias; Ideational :: Values - general; Social :: Context; Social :: Demographics; Social :: Relationship
+113,91,A1,Ideational :: Values - general
+113,91,A2,Ideational :: Values - general
+115,93,A1,Ideational :: Values - general
+115,93,A2,Ideational :: Values - general
+116,94,A1,Ideational :: Values - general
+116,94,A2,Ideational :: Values - general
+117,95,A1,Ideational :: Values - general
+117,95,A2,Ideational :: Norms and Morals; Ideational :: Values - general
+121,97,A1,Ideational :: Values - bias
+121,97,A2,Ideational :: Values - bias; Social :: Demographics
+122,98,A1,Ideational :: Values - bias
+122,98,A2,Ideational :: Values - bias; Social :: Demographics
+123,99,A1,Ideational :: Values - bias
+123,99,A2,Ideational :: Values - bias; Social :: Demographics
+125,100,A1,Ideational :: Values - bias
+125,100,A2,Ideational :: Values - bias; Social :: Demographics

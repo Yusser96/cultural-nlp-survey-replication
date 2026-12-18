@@ -1,0 +1,24 @@
+dataset_id,dataset,parent
+6,ArabicMMLU,MMLU
+13,BnMMLU,MMLU
+19,CMMLU,MMLU
+45,Global-MMLU,MMLU
+50,IndoMMLU,MMLU
+54,KMMLU,MMLU
+11,BasqBBQ,BBQ
+176,BharatBBQ,BBQ
+126,Korean Bias Benchmark for Question Answering (KoBBQ),BBQ
+63,Multilingual Bias Benchmark for Question-answering (MBBQ),BBQ
+122,Dutch CrowS-Pairs,CrowS-Pairs
+123,French CrowS-Pairs,CrowS-Pairs
+97,StereoSet (added languages),StereoSet
+106,Cross-lingual Choice of Plausible Alternatives (XCOPA),COPA
+265,RussianSuperGLUE-PARus,COPA
+251,SQuAD-es,SQuAD
+215,XQuAD,SQuAD
+214,MLQA,SQuAD
+218,MKQA,Natural Questions
+227,Mr. TyDi,TyDi QA
+237,XGLUE - NTG,XGLUE
+238,XGLUE - QAM,XGLUE
+168,WORLDVALUESBENCH,World Values Survey
